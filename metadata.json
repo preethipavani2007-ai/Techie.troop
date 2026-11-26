@@ -1,0 +1,6 @@
+{
+  "name": "TECHIETROOP",
+  "description": "TECHIETROOP — A Student Networking and Innovation Platform for B.Tech students at Chanakya University. Your campus. Your ideas. Your connections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
